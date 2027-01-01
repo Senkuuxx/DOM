@@ -1,0 +1,44 @@
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+#categories {
+  display: flex;
+  gap: 30px;
+}
+
+#categories .item {
+  padding: 10px;
+}
+
+#gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+#gallery img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+}
+
+#counter {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#counter button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+#value {
+  font-size: 20px;
+  font-weight: bold;
+}
